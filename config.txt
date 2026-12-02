@@ -1,2 +1,1 @@
-MCU = esp32
-BUS = CAN, 500k
+MCU = stm32f446
