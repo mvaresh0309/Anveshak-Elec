@@ -1,1 +1,2 @@
 # Electrical Module
+## Pinout notes
