@@ -1,1 +1,2 @@
 MCU = esp32
+BUS = CAN, 500k
